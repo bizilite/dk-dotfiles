@@ -1,0 +1,111 @@
+configuration {
+	modes: "window,drun,run,ssh";
+	font: "Terminus 12";
+	show-icons: true;
+	terminal: "kitty";
+	icon-theme: "Papirus";
+	sidebar-mode: true;
+	scroll-method: 1;
+	kb-mode-next: "Shift+Right,Control+Tab";
+	kb-mode-previous: "Shift+Left,Control+ISO_Left_Tab";
+	kb-row-left: "Control+Page_Up";
+	kb-row-right: "Control+Page_Down";
+
+	timeout {
+		action: "kb-cancel";
+		delay: 0;
+	}
+	filebrowser {
+		directories-first: true;
+		sorting-method: "name";
+	}
+}
+
+@theme "/dev/null"
+
+* {
+	white: #FFFFFF;
+	black: #000000;
+	background-color: @black;
+	text-color: @white;
+	margin: 0;
+	padding: 0;
+}
+
+window {
+	background-color: @black;
+	border: 1px solid;
+	border-radius: 0px;
+	border-color: @white;
+	width: 500px;
+	children: [mainbox];
+}
+
+mainbox {
+	border: 0;
+	orientation: vertical;
+	children: [inputbar, listview, sidebar];
+	padding: 0px;
+}
+
+inputbar {
+	background-color: @black;
+	text-color: @white;
+	children: [entry];
+	border: 0px 0px 1px 0px;
+	border-color: @white;
+}
+
+entry {
+	background-color: @black;
+	text-color: @white;
+	padding: 6px;
+}
+
+listview {
+	background-color: @black;
+	text-color: @white;
+	padding: 1px 0px;
+	lines: 8;
+}
+
+element {
+	background-color: @black;
+	text-color: @white;
+	border: 0;
+	padding: 6px 6px;
+	children: [element-icon, element-text];
+}
+
+element selected {
+	background-color: @white;
+	text-color: @black;
+}
+
+element-icon selected {
+	background-color: @white;
+}
+
+element-text selected {
+	background-color: @white;
+	text-color: @black;
+}
+
+sidebar {
+	background-color: @black;
+	border: 1px 0px 0px 0px;
+	border-color: @white;
+	padding: 0px;
+	width: 0px;
+}
+
+button {
+	background-color: @black;
+	text-color: @white;
+	padding: 8px;
+}
+
+button selected {
+	background-color: @white;
+	text-color: @black;
+}

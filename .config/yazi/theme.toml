@@ -1,0 +1,198 @@
+# ============================================================
+#  Yazi — Pure Black (Fixed Border)
+# ============================================================
+
+[app]
+overall = { bg = "#000000" }
+
+[mgr]
+cwd = { fg = "#ffffff" }
+
+hovered        = { fg = "#000000", bg = "#ffffff", bold = true }
+find_keyword   = { fg = "#000000", bg = "#ffffff", bold = true }
+find_position  = { fg = "#ffffff", italic = true }
+symlink_target = { fg = "#666666", italic = true }
+
+marker_copied   = { fg = "#ffffff", bg = "#333333" }
+marker_cut      = { fg = "#ffffff", bg = "#333333" }
+marker_marked   = { fg = "#000000", bg = "#ffffff" }
+marker_selected = { fg = "#000000", bg = "#ffffff" }
+
+count_copied   = { fg = "#ffffff", bold = true }
+count_cut      = { fg = "#ffffff", bold = true }
+count_selected = { fg = "#000000", bg = "#ffffff", bold = true }
+
+border_symbol = "│"
+border_chars = "──││┌┐└┘"
+border_style = { fg = "#ffffff" }
+
+[border]
+type  = "outline"
+style = { fg = "#ffffff" }
+
+[header]
+border_style = { fg = "#ffffff" }
+
+[status]
+overall      = { fg = "#ffffff", bg = "#000000" }
+# border_style замыкает рамку снизу
+border_style = { fg = "#ffffff" }
+sep_left     = { open = "", close = "" }
+sep_right    = { open = "", close = "" }
+
+perm_type  = { fg = "#ffffff" }
+perm_read  = { fg = "#ffffff" }
+perm_write = { fg = "#ffffff" }
+perm_exec  = { fg = "#ffffff", bold = true }
+perm_sep   = { fg = "#ffffff" }
+
+progress_label  = { fg = "#ffffff", bold = true }
+progress_normal = { fg = "#000000", bg = "#ffffff" }
+progress_error  = { fg = "#ffffff", bg = "#333333" }
+
+[indicator]
+parent  = { fg = "#000000", bg = "#ffffff" }
+current = { fg = "#000000", bg = "#ffffff" }
+preview = { fg = "#000000", bg = "#ffffff" }
+padding = { open = "▐", close = "▌" }
+
+[tabs]
+active    = { fg = "#000000", bg = "#ffffff", bold = true }
+inactive  = { fg = "#555555", bg = "#000000" }
+sep_inner = { open = " ", close = " " }
+sep_outer = { open = "", close = "" }
+
+[mode]
+normal_main = { fg = "#000000", bg = "#ffffff", bold = true }
+normal_alt  = { fg = "#ffffff", bg = "#000000" }
+select_main = { fg = "#000000", bg = "#ffffff", bold = true }
+select_alt  = { fg = "#000000", bg = "#ffffff" }
+unset_main  = { fg = "#000000", bg = "#555555", bold = true }
+unset_alt   = { fg = "#555555", bg = "#111111" }
+
+[which]
+cols            = 3
+mask            = { bg = "#000000" }
+cand            = { fg = "#ffffff", bold = true }
+rest            = { fg = "#444444" }
+desc            = { fg = "#888888" }
+separator       = " -> "
+separator_style = { fg = "#ffffff" }
+
+[confirm]
+border     = { fg = "#ffffff" }
+title      = { fg = "#ffffff", bold = true }
+body       = { fg = "#ffffff" }
+list       = { fg = "#ffffff" }
+btn_yes    = { fg = "#000000", bg = "#ffffff", bold = true }
+btn_no     = { fg = "#000000", bg = "#ffffff", bold = true }
+btn_labels = ["Yes", "No"]
+
+[spot]
+border   = { fg = "#ffffff" }
+title    = { fg = "#ffffff", bold = true }
+tbl_col  = { fg = "#ffffff", bold = true }
+tbl_cell = { fg = "#000000", bg = "#ffffff" }
+
+[notify]
+title_info  = { fg = "#ffffff", bold = true }
+title_warn  = { fg = "#ffffff", bold = true }
+title_error = { fg = "#ffffff", bold = true, italic = true }
+
+[pick]
+border   = { fg = "#ffffff" }
+active   = { fg = "#000000", bg = "#ffffff", bold = true }
+inactive = { fg = "#666666" }
+
+[input]
+border   = { fg = "#ffffff" }
+title    = { fg = "#ffffff", bold = true }
+value    = { fg = "#ffffff" }
+selected = { fg = "#000000", bg = "#ffffff" }
+
+[cmp]
+border       = { fg = "#ffffff" }
+active       = { fg = "#000000", bg = "#ffffff", bold = true }
+inactive     = { fg = "#666666" }
+icon_file    = ""
+icon_folder  = ""
+icon_command = ""
+
+[tasks]
+border  = { fg = "#ffffff" }
+title   = { fg = "#ffffff", bold = true }
+hovered = { fg = "#000000", bg = "#ffffff", bold = true }
+
+[help]
+on      = { fg = "#ffffff", bold = true }
+run     = { fg = "#cccccc" }
+desc    = { fg = "#666666" }
+hovered = { fg = "#000000", bg = "#ffffff", bold = true }
+footer  = { fg = "#333333", italic = true }
+icon_info  = ""
+icon_warn  = ""
+icon_error = ""
+
+[filetype]
+rules = [
+    { url = "*/", fg = "white", bold = true },
+    { url = "*",  fg = "white" }
+]
+
+[icon]
+prepend_exts = [
+    { name = "zip",  text = "󰿺", fg = "white" },
+    { name = "tar",  text = "󰿺", fg = "white" },
+    { name = "gz",   text = "󰿺", fg = "white" },
+    { name = "7z",   text = "󰿺", fg = "white" },
+    { name = "rar",  text = "󰿺", fg = "white" },
+    { name = "xz",   text = "󰿺", fg = "white" },
+    { name = "bz2",  text = "󰿺", fg = "white" },
+    { name = "zst",  text = "󰿺", fg = "white" },
+    { name = "mp4",  text = "󰕧", fg = "white" },
+    { name = "mkv",  text = "󰕧", fg = "white" },
+    { name = "avi",  text = "󰕧", fg = "white" },
+    { name = "mov",  text = "󰕧", fg = "white" },
+    { name = "webm", text = "󰕧", fg = "white" },
+    { name = "mp3",  text = "󰎈", fg = "white" },
+    { name = "flac", text = "󰎈", fg = "white" },
+    { name = "wav",  text = "󰎈", fg = "white" },
+    { name = "ogg",  text = "󰎈", fg = "white" },
+    { name = "m4a",  text = "󰎈", fg = "white" },
+    { name = "raw",  text = "󰎈", fg = "white" },
+    { name = "jpeg", text = "󰋩", fg = "white" },
+    { name = "jpg",  text = "󰋩", fg = "white" },
+    { name = "png",  text = "󰋩", fg = "white" },
+    { name = "svg",  text = "󰋩", fg = "white" },
+    { name = "webp", text = "󰋩", fg = "white" },
+    { name = "sh",   text = "", fg = "white" },
+    { name = "ini",  text = "", fg = "white" },
+    { name = "json", text = "", fg = "white" },
+    { name = "toml", text = "", fg = "white" },
+    { name = "yaml", text = "", fg = "white" },
+    { name = "*",    text = "󰈔", fg = "white" },
+    { name = "txt",  text = "󰈙", fg = "white" },
+    { name = "md",   text = "󰍔", fg = "white" },
+    { name = "log",  text = "󰈙", fg = "white" },
+    { name = "pdf",  text = "󰈙", fg = "white" }
+]
+
+prepend_dirs = [
+    { name = ".config",      text = "", fg = "white" },
+    { name = "node_modules", text = "", fg = "white" },
+    { name = "npm",          text = "", fg = "white" },
+    { name = "Downloads",    text = "󰉍", fg = "white" },
+    { name = "wallpaper",    text = "󰋩", fg = "white" },
+    { name = "Загрузки",     text = "󰉍", fg = "white" },
+    { name = "Музыка",       text = "󰎈", fg = "white" }, 
+    { name = "Изображения",  text = "󰋩", fg = "white" },
+    { name = "видео",        text = "󰕧", fg = "white" },
+    { name = "*",            text = "󰉋", fg = "white" }
+]
+
+prepend_conds = [
+    { if = "dir",    text = "󰉋", fg = "white" },
+    { if = "video",  text = "󰕧", fg = "white" },
+    { if = "image",  text = "󰋩", fg = "white" },
+    { if = "!dir",   text = "󰈔", fg = "white" }
+]

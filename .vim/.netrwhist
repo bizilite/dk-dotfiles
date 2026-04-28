@@ -1,0 +1,8 @@
+let g:netrw_dirhistmax  =10
+let g:netrw_dirhistcnt =6
+let g:netrw_dirhist_6='/home/bizilite/dk'
+let g:netrw_dirhist_5='/home/bizilite/wallpaper'
+let g:netrw_dirhist_4='/home/bizilite/Архивы'
+let g:netrw_dirhist_3='/home/bizilite'
+let g:netrw_dirhist_2='/home/bizilite/iso'
+let g:netrw_dirhist_1='/usr/share/fonts/Adwaita'

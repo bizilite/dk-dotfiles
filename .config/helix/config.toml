@@ -1,0 +1,3 @@
+theme = "white-dark"
+[editor.file-picker]
+hidden = false   

@@ -1,0 +1,158 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.jso",
+    "logo": {
+    "type": "builtin",
+    "source": "arch_small",
+    "color": {
+    "1": "white",
+    "2": "white"
+     },
+    "height": 15,
+    "width": 30,
+    "padding": {
+        "top": 5,
+        "left": 3
+    },
+},
+
+
+    
+
+    "modules": [
+        "break",
+        {
+            "type": "custom",
+            "format": "\u001b[97m┌──────────────────────\u001b[97mHardware\u001b[97m──────────────────────┐"
+        },
+        {
+            "type": "host",
+            "key": "  PC",
+            "keyColor": "bright_white"
+        },
+        {
+            "type": "cpu",
+            "key": "│ ├ ",
+            "keyColor": "bright_white"
+        },
+        {
+            "type": "gpu",
+            "key": "│ ├󰍛 ",
+            "keyColor": "bright_white"
+        },
+        {
+            "type": "memory",
+            "key": "│ ├󰍛 ",
+            "keyColor": "bright_white"
+        },
+        {
+            "type": "swap",
+            "key": "│ ├󰍛 ",
+            "keyColor": "bright_white"
+        },
+        {
+            "type": "disk",
+            "key": "└ └ ",
+            "keyColor": "bright_white"
+        },
+        {
+            "type": "custom",
+            "format": "\u001b[97m└────────────────────────────────────────────────────┘"
+        },
+        "break",
+        {
+            "type": "custom",
+            "format": "\u001b[97m┌──────────────────────\u001b[97mSoftware\u001b[97m──────────────────────┐"
+        },
+        {
+            "type": "os",
+            "key": "  OS",
+            "keyColor": "bright_white"
+        },
+        {
+            "type": "kernel",
+            "key": "│ ├ ",
+            "keyColor": "bright_white"
+        },
+        {
+            "type": "bios",
+            "key": "│ ├ ",
+            "keyColor": "bright_white"
+        },
+        {
+            "type": "packages",
+            "key": "│ ├󰏖 ",
+            "keyColor": "bright_white"
+        },
+        {
+            "type": "shell",
+            "key": "└ └ ",
+            "keyColor": "bright_white"
+        },
+        "break",
+        {
+            "type": "de",
+            "key": " DE",
+            "keyColor": "bright_white"
+        },
+        {
+            "type": "lm",
+            "key": "│ ├ ",
+            "keyColor": "bright_white"
+        },
+        {
+            "type": "wm",
+            "key": "│ ├ ",
+            "keyColor": "bright_white"
+        },
+        {
+            "type": "wmtheme",
+            "key": "│ ├󰉼",
+            "keyColor": "bright_white"
+        },
+        {
+            "type": "terminal",
+            "key": "└ └ ",
+            "keyColor": "bright_white"
+        },
+        {
+            "type": "custom",
+            "format": "\u001b[97m└────────────────────────────────────────────────────┘"
+        },
+        "break",
+        {
+            "type": "custom",
+            "format": "\u001b[97m┌────────────────────\u001b[97mUptime / Age / DT\u001b[97m────────────────────┐"
+        },
+        {
+            "type": "command",
+            "key": "  OS Age ",
+            "keyColor": "bright_white",
+            "text": "birth_install=$(stat -c %W /); current=$(date +%s); time_progression=$((current - birth_install)); days_difference=$((time_progression / 86400)); echo $days_difference days"
+        },
+        {
+            "type": "uptime",
+            "key": "  Uptime ",
+            "keyColor": "bright_white"
+        },
+        {
+            "type": "datetime",
+            "key": "  DateTime ",
+            "keyColor": "bright_white"
+        },
+        {
+            "type": "custom",
+            "format": "\u001b[97m└─────────────────────────────────────────────────────────┘"
+        },
+
+//        {
+//            "type": "colors"
+//        },
+//
+//       {
+//            "type": "colors",
+//            "paddingLeft": 2,
+//            "symbol": "circle"
+//        }
+ 
+    ]
+}

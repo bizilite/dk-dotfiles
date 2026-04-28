@@ -1,0 +1,5 @@
+[theme]
+use = "theme.toml"
+
+[manager]
+show_border = true 

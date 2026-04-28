@@ -1,0 +1,208 @@
+"ui.background" = { bg = "black" }
+"ui.background.separator" = { fg = "white" }
+"ui.text" = "white"
+"ui.text.focus" = "white"
+"ui.text.inactive" = "white"
+"ui.text.info" = "white"
+"ui.text.directory" = "white"
+
+"ui.selection" = { bg = "#ffffff10" }
+"ui.selection.primary" = { bg = "#444444" }
+"ui.highlight" = { bg = "#1a1a1a" }
+"ui.highlight.frameline" = { bg = "#1a1a1a" }
+
+"ui.cursor" = { fg = "black", bg = "white" }
+"ui.cursor.primary" = { fg = "black", bg = "white" }
+"ui.cursor.match" = { fg = "black", bg = "white" }
+"ui.cursorline.primary" = { bg = "#111111" }
+"ui.cursorline.secondary" = { bg = "#111111" }
+"ui.cursorcolumn.primary" = { bg = "#111111" }
+"ui.cursorcolumn.secondary" = { bg = "#111111" }
+
+"ui.virtual.ruler" = { bg = "#0a0a0a" }
+"ui.virtual.whitespace" = { fg = "white" }
+"ui.virtual.indent-guide" = { fg = "white" }
+"ui.virtual.inlay-hint" = "white"
+"ui.virtual.inlay-hint.parameter" = "white"
+"ui.virtual.inlay-hint.type" = "white"
+"ui.virtual.wrap" = { fg = "white" }
+"ui.virtual.jump-label" = { fg = "white", modifiers = ["bold"] }
+
+"ui.statusline" = { fg = "white", bg = "black" }
+"ui.statusline.inactive" = { fg = "white", bg = "black" }
+"ui.statusline.normal" = { fg = "black", bg = "white", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "black", bg = "white", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "black", bg = "white", modifiers = ["bold"] }
+"ui.statusline.separator" = { fg = "white" }
+
+"ui.bufferline" = { fg = "white", bg = "black" }
+"ui.bufferline.active" = { fg = "black", bg = "white", modifiers = ["bold"] }
+"ui.bufferline.background" = { bg = "black" }
+
+"ui.window" = { fg = "black" }
+"ui.linenr" = "white"
+"ui.linenr.selected" = { fg = "black", bg = "white", modifiers = ["bold"] }
+"ui.gutter" = { bg = "black" }
+"ui.gutter.selected" = { bg = "#ffffff" }
+
+"ui.menu" = { fg = "white", bg = "black" }
+"ui.menu.selected" = { fg = "black", bg = "white" }
+"ui.menu.scroll" = { fg = "white", bg = "#333333" }
+"ui.popup" = { bg = "black" }
+"ui.popup.info" = { fg = "white", bg = "black" }
+"ui.popup.border" = { fg = "white" }
+"ui.help" = { fg = "white", bg = "black" }
+
+"ui.picker.header" = { fg = "white", modifiers = ["bold"] }
+"ui.picker.header.column" = "white"
+"ui.picker.header.column.active" = { fg = "white", modifiers = ["bold"] }
+
+"ui.debug.breakpoint" = "white"
+"ui.debug.active" = "white"
+
+"diagnostic" = { underline = { color = "blue", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "light_gray", style = "curl" } }
+"diagnostic.info" = { underline = { color = "blue", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "yellow", style = "curl" } }
+"diagnostic.error" = { underline = { color = "red", style = "curl" } }
+"diagnostic.unnecessary" = { modifiers = ["dim"] }
+"diagnostic.deprecated" = { modifiers = ["dim"] }
+
+"error" = "red"
+"warning" = "yellow"
+"info" = "blue"
+"hint" = "white"
+
+"spell" = { fg = "red" }
+
+"tabstop" = { fg = "black", bg = "light_gray" }
+
+
+"special" = "magenta"
+
+
+
+"attribute" = "green"
+
+"type" = "blue"
+"type.builtin" = "blue"
+"type.parameter" = "blue"
+"type.enum" = "blue"
+"type.enum.variant" = "blue"
+
+"constructor" = "blue"
+
+"constant" = "blue"
+"constant.builtin" = "blue"
+"constant.builtin.boolean" = "orange"
+"constant.character" = "green"
+"constant.character.escape" = "magenta"
+"constant.numeric" = "orange"
+"constant.numeric.integer" = "orange"
+"constant.numeric.float" = "orange"
+
+"string" = "yellow"
+"string.regexp" = "magenta"
+"string.special" = "green"
+"string.special.path" = "blue"
+"string.special.url" = "green"
+"string.special.symbol" = "green"
+
+"comment" = { fg = "gray", modifiers = ["italic"] }
+"comment.line" = { fg = "gray", modifiers = ["italic"] }
+"comment.line.documentation" = { fg = "light_gray" }
+"comment.block" = { fg = "gray", modifiers = ["italic"] }
+"comment.block.documentation" = { fg = "light_gray" }
+"comment.unused" = { fg = "gray", modifiers = ["italic"] }
+
+"variable" = "white"
+"variable.builtin" = "blue"
+"variable.parameter" = "orange"
+"variable.other" = "white"
+"variable.other.member" = "light_gray"
+"variable.other.member.private" = "light_gray"
+
+"label" = "magenta"
+
+"punctuation" = "white"
+"punctuation.delimiter" = "light_gray"
+"punctuation.bracket" = "white"
+"punctuation.special" = "orange"
+
+"keyword" = "magenta"
+"keyword.control" = "magenta"
+"keyword.control.conditional" = "magenta"
+"keyword.control.repeat" = "magenta"
+"keyword.control.import" = "magenta"
+"keyword.control.return" = "magenta"
+"keyword.control.exception" = "magenta"
+"keyword.operator" = "orange"
+"keyword.directive" = "orange"
+"keyword.function" = "magenta"
+"keyword.storage" = "magenta"
+"keyword.storage.type" = "magenta"
+"keyword.storage.modifier" = "magenta"
+
+"operator" = "orange"
+
+"function" = "green"
+"function.builtin" = "green"
+"function.method" = "green"
+"function.method.private" = "green"
+"function.macro" = "magenta"
+"function.special" = "magenta"
+
+"tag" = "magenta"
+"tag.builtin" = "magenta"
+
+"namespace" = "blue"
+
+
+"markup" = "white"
+"markup.heading" = { fg = "blue", modifiers = ["bold"] }
+"markup.heading.marker" = "gray"
+"markup.list" = "orange"
+"markup.list.unnumbered" = "orange"
+"markup.list.numbered" = "orange"
+"markup.list.checked" = "green"
+"markup.list.unchecked" = "gray"
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link" = "green"
+"markup.link.url" = "green"
+"markup.link.label" = "magenta"
+"markup.link.text" = "green"
+"markup.quote" = "gray"
+"markup.raw" = "yellow"
+"markup.raw.inline" = "yellow"
+"markup.raw.block" = "yellow"
+
+
+"diff" = "white"
+"diff.plus" = "green"
+"diff.plus.gutter" = "green"
+"diff.minus" = "red"
+"diff.minus.gutter" = "red"
+"diff.delta" = "yellow"
+"diff.delta.moved" = "blue"
+"diff.delta.gutter" = "yellow"
+"diff.delta.conflict" = "red"
+
+[palette]
+black       = "#000000"
+darker_gray = "#111111"
+dark_gray   = "#1a1a1a"
+cursorline_bg = "#151515"
+selection_bg     = "#2a2a2a"
+selection_bg_primary = "#3a3a3a"
+gray        = "#555555"
+light_gray  = "#888888"
+white       = "#ffffff"
+
+red         = "#ff5555"
+green       = "#50fa7b"
+yellow      = "#f1fa8c"
+blue        = "#8be9fd"
+magenta     = "#ff79c6"
+orange      = "#ffb86c"
